@@ -55,103 +55,6 @@
     @media(max-width:850px){.nav{gap:12px;justify-content:center;overflow:hidden}.nav a{font-size:.72rem}.nav .pill{padding:9px 12px}.hero{grid-template-columns:1fr}.hero-copy{padding:70px 24px 90px}.hero-media{min-height:520px}.hero-copy:after{right:-70px;bottom:-40px}.split,.producer-grid,.agro-grid,.services .intro,.closing-inner,.partners-head,.testimonials-head,.location-grid,.videos-head,.news-head,.calendar-grid,.reference-inner{grid-template-columns:1fr}.quote-row{grid-template-columns:1fr}.quote-photo{min-height:380px}.producer h2{max-width:700px}.patria-wrap{grid-template-columns:1fr}.patria-flag{min-height:330px}.patria-copy{padding:62px 24px 72px}.service{grid-template-columns:46px 1fr}.service p{grid-column:2}.process-head{display:block}.price{margin-top:25px;display:inline-block}.steps{grid-template-columns:1fr 1fr}.step:nth-child(2){border-right:0}.step:nth-child(3),.step:nth-child(4){border-top:1px solid var(--line)}.news-item{grid-template-columns:120px 1fr}.news-item p{grid-column:2}.news-link{grid-column:2}.reference-inner{gap:18px;padding:34px 0}.location-copy{position:static}.map-shell,.map-canvas{min-height:420px;height:420px}section{padding-top:78px;padding-bottom:78px}.patria,.reference-band{padding-top:0;padding-bottom:0}}
     @media(max-width:520px){.nav{padding:12px 8px;gap:10px}.nav .nav-about,.nav .nav-secondary,.nav .nav-mobile-hide{display:none}.nav a{font-size:.67rem}.nav .pill{padding:8px 9px}h1{font-size:3.6rem}.hero-media{min-height:430px}.quote-box{padding:36px 26px}.local-call{grid-template-columns:1fr;gap:14px}.local-call b{font-size:2.7rem}.patria-flag{min-height:260px;gap:18px;padding:0 18px}.patria-seal{width:88px;height:88px;font-size:.58rem}.patria h2{font-size:3.25rem}.patria-message{grid-template-columns:1fr}.patria-message p,.patria-message p:not(:first-child){padding:16px 0;border-left:0;border-bottom:1px solid rgba(16,44,89,.22)}.steps,.video-grid,.cycle-grid{grid-template-columns:1fr}.step,.step:not(:first-child){padding:24px 0;border-right:0;border-top:1px solid var(--line);min-height:0}.step:first-child{border-top:0}.process h2{font-size:3rem}.news-item{grid-template-columns:1fr;gap:12px}.news-item p,.news-link{grid-column:1}.news-date{margin-bottom:2px}.cycle,.cycle:nth-child(even){padding:22px 0;border-left:0}.reference-inner strong{font-size:2.6rem}.partner{grid-template-columns:42px 1fr;gap:15px}.partner p{grid-column:2}.review-grid{grid-template-columns:1fr}.review,.review:nth-child(even){padding:28px 0}.review:nth-child(odd){border-right:0}.video-grid{gap:44px}.video-player{max-width:360px}.map-shell,.map-canvas{min-height:340px;height:340px}.map-fallback{min-height:340px;padding:26px}.nav .pill{padding:9px 12px}.closing h2{font-size:3.2rem}}
   
-    /* ===== TIENDA AGV (estilo app de catálogo) ===== */
-    .store{background:#0b6b34;color:#fff;padding:34px max(20px,calc((100vw - 1220px)/2)) 30px;position:relative;overflow:hidden}
-    .store:after{content:"";position:absolute;right:-90px;top:-90px;width:300px;height:300px;border-radius:50%;border:56px solid rgba(184,212,69,.35);pointer-events:none}
-    .store-top{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;position:relative;z-index:1;flex-wrap:wrap}
-    .store-brand{font-weight:800;letter-spacing:.02em;font-size:.85rem;text-transform:uppercase;opacity:.92}
-    .store-cart{position:relative;background:#fff;color:#0b6b34;border:0;border-radius:999px;padding:11px 18px;font-weight:800;font-family:inherit;cursor:pointer;display:inline-flex;align-items:center;gap:8px;font-size:.92rem}
-    .store-cart b{background:#c62828;color:#fff;border-radius:999px;min-width:22px;height:22px;display:inline-flex;align-items:center;justify-content:center;font-size:.78rem;padding:0 6px}
-    .store h2.greet{font-family:"Archivo",system-ui,sans-serif;font-weight:800;font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.1;margin:14px 0 6px;letter-spacing:-.02em}
-    .store .greet-sub{margin:0;opacity:.88;max-width:560px;font-size:1rem}
-    .store-search{position:relative;z-index:1;margin-top:22px;max-width:720px}
-    .store-search label{display:block;font-weight:700;font-size:1.05rem;margin-bottom:10px}
-    .store-search .search-wrap{display:flex;align-items:center;background:#fff;border-radius:14px;padding:6px 6px 6px 16px;gap:10px;box-shadow:0 10px 30px rgba(0,0,0,.18)}
-    .store-search input{flex:1;border:0;outline:0;font:inherit;font-size:1rem;color:#183527;min-width:0;background:transparent}
-    .store-search input::placeholder{color:#7a8a7e}
-    .store-search .go{background:#0b6b34;color:#fff;border:0;border-radius:10px;padding:11px 18px;font-weight:800;font-family:inherit;cursor:pointer}
-    .cat-chips{position:relative;z-index:1;display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}
-    .chip{border:1.5px solid rgba(255,255,255,.65);background:transparent;color:#fff;border-radius:999px;padding:8px 15px;font:inherit;font-weight:700;font-size:.86rem;cursor:pointer}
-    .chip[aria-pressed="true"]{background:#fff;color:#0b6b34;border-color:#fff}
-    .chip small{opacity:.75;font-weight:600}
-    .catalog{background:var(--paper);padding:56px max(20px,calc((100vw - 1220px)/2)) 70px}
-    .catalog-head{display:flex;justify-content:space-between;align-items:end;gap:18px;flex-wrap:wrap;margin-bottom:8px}
-    .catalog h2,.catalog h3.cat-title{font-family:"Archivo",system-ui,sans-serif;font-weight:800;letter-spacing:-.02em;color:var(--ink)}
-    .catalog h2{font-size:clamp(1.7rem,3.4vw,2.3rem);margin:0}
-    .catalog h3.cat-title{font-size:clamp(1.4rem,2.6vw,1.8rem);margin:38px 0 4px}
-    .catalog .count-line{color:var(--muted);font-weight:600;margin:0}
-    .avail-toggle{display:inline-flex;align-items:center;gap:9px;font-weight:700;color:var(--ink);cursor:pointer;font-size:.93rem}
-    .avail-toggle input{width:19px;height:19px;accent-color:#0b6b34}
-    .pgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:22px}
-    @media(max-width:1000px){.pgrid{grid-template-columns:repeat(3,1fr)}}
-    @media(max-width:680px){.pgrid{grid-template-columns:repeat(2,1fr);gap:13px}}
-    .pcard{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;text-align:left}
-    @media(prefers-color-scheme:dark){.pcard{background:#14271d}}
-    .pcard .thumb{border:0;padding:0;cursor:pointer;background:#e9eae6;display:block;width:100%}
-    .thumb-art{aspect-ratio:4/3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:#fff;padding:16px;text-align:center}
-    .thumb-art svg{width:52px;height:52px}
-    .thumb-art .pres{font-weight:800;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;background:rgba(0,0,0,.22);padding:4px 11px;border-radius:999px}
-    .thumb-art .catname{font-size:.78rem;font-weight:700;opacity:.92;letter-spacing:.08em}
-    .cat-HERBICIDA{background:linear-gradient(150deg,#2e7d32,#1b4d2e)}
-    .cat-FOLIARE{background:linear-gradient(150deg,#7aa72e,#4c7016)}
-    .cat-INSECTICIDA{background:linear-gradient(150deg,#b3541e,#7c3410)}
-    .cat-FUNGICIDA{background:linear-gradient(150deg,#4a6fa5,#2c4a73)}
-    .cat-FERTILIZANTE{background:linear-gradient(150deg,#97742f,#6b4e1c)}
-    .cat-OTRO{background:linear-gradient(150deg,#5f7263,#3c4f42)}
-    .pcard-body{padding:14px 15px 15px;display:flex;flex-direction:column;gap:5px;flex:1}
-    .pcard h4{margin:0;font-size:.98rem;line-height:1.3;color:var(--ink);font-weight:800}
-    .pcard .code{color:var(--muted);font-size:.83rem;font-weight:600}
-    .pcard .unit{color:var(--muted);font-size:.83rem}
-    .avail{display:flex;align-items:center;gap:8px;font-weight:700;font-size:.86rem;margin-top:4px;color:var(--ink)}
-    .dot{width:11px;height:11px;border-radius:50%;flex:none}
-    .dot-ok{background:#12994a}.dot-bajo{background:#e8a100}.dot-out{background:#c62828}
-    .pcard .actions-row{margin-top:auto;padding-top:12px;display:flex;gap:8px}
-    .btn-quote{flex:1;background:#0b6b34;color:#fff;border:1.5px solid #0b6b34;border-radius:10px;padding:10px 8px;font:inherit;font-weight:800;font-size:.9rem;cursor:pointer}
-    .btn-quote:hover{background:#095a2c}
-    .btn-quote.added{background:#fff;color:#0b6b34}
-    .btn-detail{background:transparent;color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;font:inherit;font-weight:700;font-size:.9rem;cursor:pointer}
-    .pcard.is-out .btn-quote{background:#fff;color:#0b6b34}
-    .empty-box{border:1.5px dashed var(--line);border-radius:14px;padding:34px;text-align:center;color:var(--muted);font-weight:600;margin-top:22px}
-    .show-more{margin:26px auto 0;display:block;background:transparent;border:1.5px solid var(--ink);color:var(--ink);border-radius:999px;padding:12px 26px;font:inherit;font-weight:800;cursor:pointer}
-    /* Detalle */
-    .modal-back{position:fixed;inset:0;background:rgba(6,25,15,.62);z-index:80;display:none;align-items:flex-end;justify-content:center}
-    .modal-back.open{display:flex}
-    .modal{background:var(--white);color:var(--ink);width:min(680px,100%);max-height:92vh;overflow:auto;border-radius:22px 22px 0 0;padding:0 0 28px;position:relative}
-    @media(min-width:700px){.modal-back{align-items:center;padding:24px}.modal{border-radius:22px}}
-    .modal .thumb-art{aspect-ratio:16/8;border-radius:0}
-    .modal-inner{padding:24px 26px 0}
-    .modal h3{font-size:clamp(1.5rem,4vw,2rem);margin:0 0 4px;line-height:1.15;font-weight:800;letter-spacing:-.01em}
-    .modal .code{color:var(--muted);font-weight:600}
-    .tag-row{display:flex;gap:9px;flex-wrap:wrap;margin:16px 0 4px}
-    .tag{background:#3f4a3a;color:#fff;border-radius:999px;padding:8px 15px;font-weight:700;font-size:.8rem;letter-spacing:.05em;text-transform:uppercase}
-    @media(prefers-color-scheme:dark){.tag{background:#2c3a2e}}
-    .modal h4{font-size:1.2rem;margin:24px 0 10px}
-    .center-row{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:15px 0}
-    .center-row .center-name{color:var(--muted);font-size:1.02rem}
-    .center-row .avail{justify-content:flex-end;font-size:.98rem}
-    .center-flex{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
-    .modal .note{color:var(--muted);margin:14px 0 0}
-    .modal .cta-row{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
-    .btn-cotizar-big{flex:1;min-width:200px;background:#fff;color:#c62828;border:1.5px solid #c62828;border-radius:12px;padding:15px;font:inherit;font-weight:800;font-size:1.05rem;cursor:pointer}
-    .btn-cotizar-big:hover{background:#c62828;color:#fff}
-    .btn-wa{flex:1;min-width:200px;background:#0b6b34;color:#fff;border:1.5px solid #0b6b34;border-radius:12px;padding:15px;font:inherit;font-weight:800;font-size:1.05rem;cursor:pointer;text-align:center;text-decoration:none}
-    .modal-close{position:absolute;top:14px;left:14px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:#183527;font-size:1.25rem;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.25);z-index:2;line-height:1}
-    /* Cotización drawer */
-    .quote-panel{position:fixed;top:0;right:0;height:100dvh;width:min(400px,94vw);background:var(--white);color:var(--ink);z-index:90;box-shadow:-18px 0 50px rgba(0,0,0,.3);display:none;flex-direction:column}
-    .quote-panel.open{display:flex}
-    .quote-panel header{padding:20px 22px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
-    .quote-panel h3{margin:0;font-size:1.25rem}
-    .quote-panel .x{border:0;background:transparent;font-size:1.4rem;cursor:pointer;color:var(--ink)}
-    .quote-items{flex:1;overflow:auto;padding:8px 22px}
-    .quote-item{display:flex;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}
-    .quote-item b{display:block;font-size:.95rem}
-    .quote-item span{color:var(--muted);font-size:.83rem}
-    .quote-item button{border:0;background:transparent;color:#c62828;font-weight:800;cursor:pointer;font:inherit;font-size:.85rem;flex:none}
-    .quote-panel footer{padding:18px 22px;border-top:1px solid var(--line)}
-    .quote-send{display:block;width:100%;background:#0b6b34;color:#fff;text-align:center;text-decoration:none;font-weight:800;padding:15px;border-radius:12px}
-    .quote-empty{color:var(--muted);font-weight:600;padding:22px 0;text-align:center}
-    @media(prefers-reduced-motion:reduce){.quote-panel{transition:none}}
-
     /* ===== CAPA CORPORATIVA 2026: productores + inversionistas ===== */
     :root{color-scheme:light;--paper:#f4f6f3;--ink:#12291d;--muted:#4d5f54;--line:#d5ddd4;--green:#0b6b34;--deep:#062e1d;--lime:#b8d445;--gold:#e8b63f;--white:#ffffff;--nav:rgba(255,255,255,.96);--shadow:0 18px 44px rgba(9,43,27,.13)}
     html{scroll-behavior:auto}
@@ -209,7 +112,7 @@
     .audience li:before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:900}
 
     .stats{background:var(--deep);color:#fff;padding-top:56px;padding-bottom:44px}
-    .stats-grid{display:grid;grid-template-columns:repeat(4,1fr)}
+    .stats-grid{display:grid;grid-template-columns:repeat(3,1fr)}
     .stat{padding:6px 26px 6px 0}
     .stat:not(:first-child){border-left:1px solid rgba(255,255,255,.25);padding-left:26px}
     .stat strong{display:block;font-size:clamp(2.1rem,4vw,3.2rem);font-weight:800;letter-spacing:-.02em;color:var(--lime);line-height:1;margin-bottom:10px;font-variant-numeric:tabular-nums}
@@ -226,12 +129,6 @@
     .step b{font-weight:800}
     .price{border-radius:6px}
     .varieties span{border-radius:6px;background:#fff}
-    .store{background:var(--green)}
-    .store:after{content:none}
-    .catalog{background:#f4f6f3}
-    .pcard{border-radius:10px}
-    .thumb-art .pres{border-radius:6px}
-    .btn-quote,.btn-detail{border-radius:6px}
 
     .investors{background:var(--deep);color:#f2f6f2}
     .inv-head{display:grid;grid-template-columns:1.05fr .95fr;gap:6vw;align-items:end}
@@ -279,7 +176,6 @@
       .nav{flex-wrap:wrap;row-gap:10px;padding-top:10px;padding-bottom:12px}
       .nav-links{width:100%;justify-content:space-between;gap:10px}
       .nav-links a{font-size:.86rem}
-      .nav-links a[href="#tienda"]{display:none}
       .nav .pill{padding:9px 14px}
       .brand-name{font-size:.95rem}
       section{scroll-margin-top:124px}
@@ -294,7 +190,6 @@
       .stats{padding-top:48px}
     }
     @media(max-width:430px){
-      .nav-links a[href="#tienda"]{display:none}
       .brand-mark{padding:9px 8px;font-size:.82rem}
       .stats-grid{grid-template-columns:1fr}
       .stat:not(:first-child){border-left:0;padding-left:0}
@@ -307,7 +202,7 @@
   <nav class="nav" aria-label="Navegación principal">
     <a class="brand" href="#inicio" aria-label="AGROVERDE AGV, inicio"><span class="brand-mark" aria-hidden="true">AGV</span><span class="brand-name"><span>AGROVERDE <b>AGV</b></span><small>AGROVERDE AGV SRL</small></span></a>
     <div class="nav-links">
-      <a class="nav-hide" href="#nosotros">Empresa</a><a href="#productores">Productores</a><a href="#tienda">Tienda</a><a href="#inversionistas">Inversionistas</a><a class="nav-hide" href="#patrocinadores">Aliados</a><a class="nav-hide" href="#noticias">Noticias</a><a class="pill" href="#contacto">Contacto</a>
+      <a class="nav-hide" href="#nosotros">Empresa</a><a href="#productores">Productores</a><a href="#inversionistas">Inversionistas</a><a class="nav-hide" href="#patrocinadores">Aliados</a><a class="nav-hide" href="#noticias">Noticias</a><a class="pill" href="#contacto">Contacto</a>
     </div>
   </nav>
 
@@ -331,10 +226,10 @@
         <ul>
           <li>Compra de arroz en cáscara con visita a la parcela</li>
           <li>Pesaje y humedad claros, liquidación transparente</li>
-          <li>Catálogo de agroquímicos con cotización por WhatsApp</li>
+          <li>Agroquímicos para tu cultivo, con cotización por WhatsApp</li>
           <li>Carga y transporte de la cosecha organizados por AGV</li>
         </ul>
-        <div class="actions"><a class="btn primary" href="https://wa.me/18094899215" target="_blank" rel="noopener">Vender mi cosecha ↗</a><a class="btn" href="#tienda">Ver catálogo</a></div>
+        <div class="actions"><a class="btn primary" href="https://wa.me/18094899215" target="_blank" rel="noopener">Vender mi cosecha ↗</a></div>
       </article>
       <article class="audience aud-inv">
         <p class="aud-tag">Para inversionistas y aliados</p>
@@ -354,7 +249,6 @@
         <div class="stat"><strong>Más de 100 mil</strong><span>fanegas al año</span></div>
         <div class="stat"><strong>184</strong><span>pesadas pagadas<br>registradas en el sistema AGV</span></div>
         <div class="stat"><strong>167</strong><span>financiamientos a productores<br>gestionados y con seguimiento</span></div>
-        <div class="stat"><strong>186</strong><span>productos en catálogo<br>herbicidas, foliares y más</span></div>
       </div>
       <p class="stats-note">Cifras de operación registradas en el sistema interno de AGROVERDE AGV.</p>
     </section>
@@ -415,66 +309,7 @@
       <div class="varieties" aria-label="Variedades que maneja AGROVERDE"><span>Lucero</span><span>Guri</span><span>Jaragua</span><span>Quisquella</span><span>Robusta</span><span>Torazo</span><span>y otras</span></div>
     </section>
 
-    <section class="store" aria-labelledby="store-title">
-    <div class="store-top">
-      <div>
-        <p class="store-brand">Catálogo AGV · Agroquímicos para el productor</p>
-        <h2 class="greet" id="store-title"><span id="greet-word">Buenas tardes</span>, productor</h2>
-        <p class="greet-sub">Consulta el catálogo real de AGROVERDE en Villa Riva, revisa la disponibilidad de cada producto y pide tu cotización por WhatsApp. Sin precios en línea: te cotizamos al momento.</p>
-      </div>
-      <button class="store-cart" id="open-quote" type="button" aria-haspopup="true">🛒 Mi cotización <b id="quote-count">0</b></button>
-    </div>
-    <form class="store-search" id="search-form" role="search">
-      <label for="q">¿Qué necesita tu cultivo hoy?</label>
-      <div class="search-wrap">
-        <input id="q" type="search" placeholder="Busca por nombre o código… ej. glifosato, HER-028" autocomplete="off" />
-        <button class="go" type="submit">Buscar</button>
-      </div>
-    </form>
-    <div class="cat-chips" id="cat-chips" role="group" aria-label="Filtrar por categoría"></div>
-  </section>
-
-  <section class="catalog" id="tienda" aria-labelledby="dest-title">
-    <div class="catalog-head">
-      <div><h2 id="dest-title">Destacados</h2><p class="count-line">Productos con disponibilidad inmediata en Villa Riva.</p></div>
-      <label class="avail-toggle"><input type="checkbox" id="only-avail" /> Solo con disponibilidad</label>
-    </div>
-    <div class="pgrid" id="featured-grid"></div>
-
-    <h3 class="cat-title" id="all-title">Todo el catálogo</h3>
-    <p class="count-line" id="result-count" role="status"></p>
-    <div class="pgrid" id="product-grid"></div>
-    <div class="empty-box" id="empty-box" hidden>No encontramos productos con ese criterio. Prueba con otro nombre o código, o pregúntanos por WhatsApp al 809-489-9215.</div>
-    <button class="show-more" id="show-more" type="button" hidden>Ver más productos</button>
-  </section>
-
-  <div class="modal-back" id="modal-back" role="dialog" aria-modal="true" aria-labelledby="modal-name">
-    <div class="modal">
-      <button class="modal-close" id="modal-close" type="button" aria-label="Volver">←</button>
-      <div id="modal-art"></div>
-      <div class="modal-inner">
-        <h3 id="modal-name"></h3>
-        <p class="code" id="modal-code"></p>
-        <div class="tag-row" id="modal-tags"></div>
-        <h4>Disponibilidad</h4>
-        <div class="center-row"><div class="center-flex"><span class="center-name">AGROVERDE AGV — C. Duarte 7 Esq, Villa Riva, Duarte</span><span class="avail" id="modal-avail"></span></div></div>
-        <p class="note" id="modal-note"></p>
-        <div class="cta-row">
-          <button class="btn-cotizar-big" id="modal-add" type="button">Cotizar</button>
-          <a class="btn-wa" id="modal-wa" href="#" target="_blank" rel="noopener">Pedir por WhatsApp ↗</a>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <aside class="quote-panel" id="quote-panel" aria-label="Mi cotización">
-    <header><h3>Mi cotización</h3><button class="x" id="close-quote" type="button" aria-label="Cerrar">×</button></header>
-    <div class="quote-items" id="quote-items"></div>
-    <footer><a class="quote-send" id="quote-send" href="#" target="_blank" rel="noopener">Enviar cotización por WhatsApp ↗</a></footer>
-  </aside>
-
-
-  <section id="inversionistas" class="investors reveal" aria-labelledby="investors-title">
+    <section id="inversionistas" class="investors reveal" aria-labelledby="investors-title">
       <div class="inv-head">
         <div><p class="section-no light">04 / INVERSIONISTAS Y ALIADOS</p><h2 id="investors-title">Capital que trabaja en la cadena del arroz.</h2></div>
         <p>AGROVERDE ya tiene lo que toma años construir: productores que siembran con nosotros, factorías que reciben nuestra cosecha y una operación diaria en Villa Riva. Buscamos aliados que aporten capital de trabajo para que esa estructura produzca a mayor escala, temporada tras temporada.</p>
@@ -583,7 +418,7 @@
         <article class="contact-route">
           <h3>Productores</h3>
           <p>Cuéntanos qué variedad manejas, dónde está tu parcela y en qué etapa va la cosecha. También cotizamos agroquímicos por WhatsApp.</p>
-          <div class="contact-links"><a class="btn whatsapp" href="https://wa.me/18094899215" target="_blank" rel="noopener">WhatsApp · 809-489-9215 ↗</a><a class="btn ghost" href="#tienda">Ver catálogo</a></div>
+          <div class="contact-links"><a class="btn whatsapp" href="https://wa.me/18094899215" target="_blank" rel="noopener">WhatsApp · 809-489-9215 ↗</a></div>
         </article>
         <article class="contact-route">
           <h3>Inversionistas y aliados</h3>
@@ -601,7 +436,7 @@
   </main>
   <footer>
     <div class="foot-brand"><strong>AGROVERDE AGV SRL</strong><span>Agroquímicos · Compra de arroz en cáscara · Logística agrícola</span></div>
-    <nav class="foot-links" aria-label="Enlaces del pie de página"><a href="#nosotros">Empresa</a><a href="#productores">Productores</a><a href="#tienda">Tienda</a><a href="#inversionistas">Inversionistas</a><a href="#noticias">Noticias</a><a href="#contacto">Contacto</a></nav>
+    <nav class="foot-links" aria-label="Enlaces del pie de página"><a href="#nosotros">Empresa</a><a href="#productores">Productores</a><a href="#inversionistas">Inversionistas</a><a href="#noticias">Noticias</a><a href="#contacto">Contacto</a></nav>
     <div class="foot-data"><span>C. Duarte 7 Esq, Villa Riva, Duarte, República Dominicana</span><span>809-489-9215 · corporativo@agroverdeagv.com</span></div>
     <p class="foot-legal">© 2026 AGROVERDE AGV SRL · Agricultura con propósito</p>
   </footer>
@@ -630,155 +465,5 @@
     })();
   </script>
 
-  <script>
-    (function(){
-      var PRODUCTS = [{"c":"ABO-005","n":"15-15-15- 1ZN","cat":"FERTILIZANTE","u":"QQ","s":0,"lvl":"Agotado"},{"c":"ABO-006","n":"15-15-15-4S","cat":"FERTILIZANTE","u":"QQ","s":1,"lvl":"Bajo"},{"c":"HER-061","n":"2-4-D KING 72 SL","cat":"HERBICIDA","u":"1 LITRO","s":0,"lvl":"Agotado"},{"c":"ABO-007","n":"20-0-30-3S","cat":"FERTILIZANTE","u":"QQ","s":0,"lvl":"Agotado"},{"c":"ABO-004","n":"20-5-20 4S","cat":"FERTILIZANTE","u":"QQ","s":0,"lvl":"Agotado"},{"c":"HER-052","n":"ABIMBAO 10 SL","cat":"HERBICIDA","u":"5 LIT","s":0,"lvl":"Agotado"},{"c":"HER-051","n":"ABIMBAO 10 SL (1 LT)","cat":"HERBICIDA","u":"1 LIT","s":2,"lvl":"Bajo"},{"c":"OTR-006","n":"ACTIVE 30","cat":"OTRO","u":"SOBRE","s":0,"lvl":"Agotado"},{"c":"HER-003","n":"AFINAO 20 AS","cat":"HERBICIDA","u":"GARRAFON DE 20","s":0,"lvl":"Agotado"},{"c":"HER-025","n":"AGRIN 2-4-D","cat":"HERBICIDA","u":"GALON 3.5 LITRO","s":0,"lvl":"Agotado"},{"c":"FOL-014","n":"AGROGIBB 10 SP (PROGY)","cat":"FOLIARE","u":"GRAMO 10","s":0,"lvl":"Agotado"},{"c":"INS-024","n":"AGROMATE 90 SP","cat":"INSECTICIDA","u":"100 GRAMO","s":1,"lvl":"Bajo"},{"c":"HER-030","n":"AGROQUAT 20SL 5LTS","cat":"HERBICIDA","u":"GALON 5 LTS","s":0,"lvl":"Agotado"},{"c":"FOL-032","n":"AGROSEMILLA CRECIMIENTO","cat":"FOLIARE","u":"1 KL","s":7,"lvl":"Bajo"},{"c":"FOL-031","n":"AGROSEMILLA FLORACION","cat":"FOLIARE","u":"1 LK","s":10,"lvl":"Bajo"},{"c":"FOL-030","n":"AGROSEMILLA INICIADOR","cat":"FOLIARE","u":"1 KL","s":17,"lvl":"OK"},{"c":"FOL-008","n":"AGROSEMILLA PRODUCCION","cat":"FOLIARE","u":"1 kl","s":25,"lvl":"OK"},{"c":"FOL-011","n":"AGROZINC","cat":"FOLIARE","u":"LITRO","s":4,"lvl":"Bajo"},{"c":"INS-030","n":"ALFAQUIM","cat":"INSECTICIDA","u":"1 LITRO","s":0,"lvl":"Agotado"},{"c":"INS-007","n":"ALICE","cat":"INSECTICIDA","u":"LITRO","s":0,"lvl":"Agotado"},{"c":"FOL-026","n":"AMINOCEL","cat":"FOLIARE","u":"1 LITROS","s":0,"lvl":"Agotado"},{"c":"FOL-036","n":"AMINOGREEN 24","cat":"FOLIARE","u":"1 LIT","s":11,"lvl":"OK"},{"c":"FOL-005","n":"AMINOPLANT","cat":"FOLIARE","u":"LITRO","s":0,"lvl":"Agotado"},{"c":"HER-035","n":"ANAMCO AGRAN (BENTAZONE) 46 SL","cat":"HERBICIDA","u":"1 LITRO","s":0,"lvl":"Agotado"},{"c":"HER-011","n":"ARADO 40 SC","cat":"HERBICIDA","u":"PINTA","s":2,"lvl":"Bajo"},{"c":"HER-063","n":"ARDIENTE","cat":"HERBICIDA","u":"5 LITRO","s":0,"lvl":"Agotado"},{"c":"HER-062","n":"ARDIENTE LT","cat":"HERBICIDA","u":"1 LITRO","s":0,"lvl":"Agotado"},{"c":"HER-047","n":"ARRIERO 60 WP (ALAY)","cat":"HERBICIDA","u":"10 GRS","s":374,"lvl":"OK"},{"c":"HER-034","n":"ARZAIC 48 EC PROPANIL","cat":"HERBICIDA","u":"GALON 3.5 LIT","s":0,"lvl":"Agotado"},{"c":"INS-033","n":"ASALTO 5 EC","cat":"INSECTICIDA","u":"1 LITRO","s":24,"lvl":"OK"},{"c":"INS-036","n":"ASALTO 5 EC (LANDACYALOTRINA)","cat":"INSECTICIDA","u":"1 LITRO","s":24,"lvl":"OK"},{"c":"HER-036","n":"ATARRAYA 46 SL","cat":"HERBICIDA","u":"1 LITRO","s":0,"lvl":"Agotado"},{"c":"OTR-008","n":"AXERCID 15 SL","cat":"OTRO","u":"LITRO","s":0,"lvl":"Agotado"},{"c":"OTR-001","n":"AXERCID PLUS","cat":"OTRO","u":"LITRO","s":0,"lvl":"Agotado"},{"c":"FOL-003","n":"AXEROOT","cat":"FOLIARE","u":"LITRO","s":1,"lvl":"Bajo"},{"c":"HER-026","n":"AZACLOR 60 EC","cat":"HERBICIDA","u":"GL 10 LTRS","s":0,"lvl":"Agotado"},{"c":"HER-033","n":"AZP COOL 20 AS (GLUFOSINATO)","cat":"HERBICIDA","u":"GARRAFON DE 20 LIT","s":0,"lvl":"Agotado"},{"c":"FOL-020","n":"AZP DESARROLLO","cat":"FOLIARE","u":"1 KILO","s":0,"lvl":"Agotado"},{"c":"FOL-019","n":"AZP INICIO","cat":"FOLIARE","u":"1 KILO","s":0,"lvl":"Agotado"},{"c":"HER-032","n":"AZP KIETO 20 AS","cat":"HERBICIDA","u":"GARRAFON DE 20","s":0,"lvl":"Agotado"},{"c":"HER-041","n":"AZP MORRO 36 AS (GLIFOSATO)","cat":"HERBICIDA","u":"200 LITROS","s":0,"lvl":"Agotado"},{"c":"HER-031","n":"AZP PARAQUAT 20 SL","cat":"HERBICIDA","u":"LITRO","s":0,"lvl":"Agotado"},{"c":"INS-020","n":"AZP TALWAR 20 EC","cat":"INSECTICIDA","u":"1 LITRO","s":0,"lvl":"Agotado"},{"c":"FUN-009","n":"AZUFRE F","cat":"FUNGICIDA","u":"SOBRE","s":4,"lvl":"Bajo"},{"c":"FUN-002","n":"AZUFROM","cat":"FUNGICIDA","u":"SOBRE","s":0,"lvl":"Agotado"},{"c":"HER-056","n":"BASAKING","cat":"HERBICIDA","u":"1 LIT","s":1,"lvl":"Bajo"},{"c":"FOL-004","n":"BIO ROOT","cat":"FOLIARE","u":"LITRO","s":1,"lvl":"Bajo"},{"c":"FOL-015","n":"BIOAX","cat":"FOLIARE","u":"LITRO","s":3,"lvl":"Bajo"},{"c":"HER-066","n":"BISAGRA 15 SL (GALON)","cat":"HERBICIDA","u":"5 LITRO","s":0,"lvl":"Agotado"},{"c":"HER-064","n":"BISAGRA 15 SL (GLUFOSINATO DE AMONIO)","cat":"HERBICIDA","u":"1 LITRO","s":13,"lvl":"OK"},{"c":"OTR-005","n":"BOMBA GURADOM","cat":"OTRO","u":"BOMBA","s":0,"lvl":"Agotado"},{"c":"HER-001","n":"CAMU GOLD 50 WP","cat":"HERBICIDA","u":"SOBRE 500 GR","s":11,"lvl":"OK"},{"c":"FOL-013","n":"CARBOXY ATP","cat":"FOLIARE","u":"LITRO","s":2,"lvl":"Bajo"},{"c":"FOL-012","n":"CARBOXY RADIGROW 7 SL","cat":"FOLIARE","u":"LITRO","s":0,"lvl":"Agotado"},{"c":"FOL-007","n":"CARBOXY ZN","cat":"FOLIARE","u":"LITRO","s":0,"lvl":"Agotado"},{"c":"INS-012","n":"CAVIAR","cat":"INSECTICIDA","u":"PINTA","s":14,"lvl":"OK"},{"c":"INS-008","n":"CAVIAR 26 SC","cat":"INSECTICIDA","u":"LITRO","s":0,"lvl":"Agotado"},{"c":"HER-008","n":"CENTELLA 35.6 SL","cat":"HERBICIDA","u":"LITRO","s":0,"lvl":"Agotado"},{"c":"HER-006","n":"CHIRON JMD 10 EC","cat":"HERBICIDA","u":"LITRO","s":0,"lvl":"Agotado"},{"c":"INS-001","n":"CHLOROCAL 2.5 CB SE UTILIZA PARA EL CONTROL DE LA PLAGAS DE ROEDORES","cat":"INSECTICIDA","u":"LITRO","s":0,"lvl":"Agotado"},{"c":"INS-009","n":"CIPERDOX","cat":"INSECTICIDA","u":"LITRO","s":0,"lvl":"Agotado"},{"c":"HER-038","n":"CLOMAZOLE","cat":"HERBICIDA","u":"1 LITRO","s":0,"lvl":"Agotado"},{"c":"HER-039","n":"CYFOP 20 EC (CYHALOFOP)","cat":"HERBICIDA","u":"1 LITRO","s":4,"lvl":"Bajo"},{"c":"HER-007","n":"CYPERAN 48 SL","cat":"HERBICIDA","u":"LITRO","s":0,"lvl":"Agotado"},{"c":"INS-017","n":"CYPERKING ULTRA 25 EC","cat":"INSECTICIDA","u":"LITRO","s":0,"lvl":"Agotado"},{"c":"INS-037","n":"CYPERMATE 25 EC (CYPERMETRINA)","cat":"INSECTICIDA","u":"250 CC","s":77,"lvl":"OK"},{"c":"INS-029","n":"DAROFOR 48 EC","cat":"INSECTICIDA","u":"1 LITRO","s":21,"lvl":"OK"},{"c":"OTR-002","n":"DASH","cat":"OTRO","u":"LITRO","s":7,"lvl":"Bajo"},{"c":"HER-043","n":"DIAZINON 60 EC (ANGLOZINON)","cat":"HERBICIDA","u":"1 LITRO","s":0,"lvl":"Agotado"},{"c":"FUN-005","n":"DIFENOZOL","cat":"FUNGICIDA","u":"LITRO","s":0,"lvl":"Agotado"},{"c":"ABO-009","n":"DITHANE NT 80 WP","cat":"FERTILIZANTE","u":"900 GR","s":0,"lvl":"Agotado"},{"c":"INS-018","n":"DIVINE 5 WG","cat":"INSECTICIDA","u":"100 GRAMOS","s":0,"lvl":"Agotado"},{"c":"HER-004","n":"DODINE 24 EC","cat":"HERBICIDA","u":"LITRO","s":2,"lvl":"Bajo"},{"c":"INS-016","n":"DRAGO","cat":"INSECTICIDA","u":"PINTA","s":0,"lvl":"Agotado"},{"c":"INS-004","n":"ELIMINISEC 55 EC","cat":"INSECTICIDA","u":"LITRO","s":1,"lvl":"Bajo"},{"c":"INS-021","n":"EMAMEZANZ","cat":"INSECTICIDA","u":"SOBRE","s":0,"lvl":"Agotado"},{"c":"INS-014","n":"EMBROMA","cat":"INSECTICIDA","u":"SOBRE","s":108,"lvl":"OK"},{"c":"FOL-034","n":"ENERGYSOIL","cat":"FOLIARE","u":"1 LIT.","s":28,"lvl":"OK"},{"c":"HER-002","n":"EPIPLOM BENTAZONE","cat":"HERBICIDA","u":"LITRO","s":0,"lvl":"Agotado"},{"c":"HER-050","n":"ESCARCOL 60 EC","cat":"HERBICIDA","u":"5 LIT","s":3,"lvl":"Bajo"},{"c":"HER-067","n":"ESPUELA (2-4-D+ PICLORAN)","cat":"HERBICIDA","u":"1 LITRO","s":20,"lvl":"OK"},{"c":"FOL-038","n":"FERTI-DESARROLLO","cat":"FOLIARE","u":"1 LIT","s":26,"lvl":"OK"},{"c":"FUN-017","n":"FERTICOZEB 80 P","cat":"FUNGICIDA","u":"900 KLG","s":0,"lvl":"Agotado"},{"c":"OTR-004","n":"FERTIGUA","cat":"OTRO","u":"PINTA","s":0,"lvl":"Agotado"},{"c":"HER-040","n":"FIXANIL 34 EC (PROPANIL)","cat":"HERBICIDA","u":"GALON DE 3.5 LIT.","s":16,"lvl":"OK"},{"c":"HER-016","n":"FRDHEZ GLUFOSINATO","cat":"HERBICIDA","u":"LITRO","s":0,"lvl":"Agotado"},{"c":"HER-054","n":"GASPAR 10 EC PRODUCTO PARA LA GERMINACION DEL ARROZ JARAGUA","cat":"HERBICIDA","u":"1 LIT.","s":0,"lvl":"Agotado"},{"c":"INS-013","n":"GHARFOS","cat":"INSECTICIDA","u":"PINTA","s":23,"lvl":"OK"},{"c":"HER-028","n":"GLIFOMASTER 35.6 SL","cat":"HERBICIDA","u":"LITRO","s":33,"lvl":"OK"},{"c":"HER-029","n":"GLIFOMASTER 35.6 SL 20 LTS","cat":"HERBICIDA","u":"GARRAFON 20 LTS","s":0,"lvl":"Agotado"},{"c":"HER-027","n":"GRAMAFIN 20 SL PARAQUAT","cat":"HERBICIDA","u":"LITROS","s":0,"lvl":"Agotado"},{"c":"HER-022","n":"GRAMISEL 40 WG","cat":"HERBICIDA","u":"SOBRE","s":1,"lvl":"Bajo"},{"c":"FOL-037","n":"GREEN P","cat":"FOLIARE","u":"1 LIT","s":28,"lvl":"OK"},{"c":"OTR-014","n":"GREEN PH","cat":"OTRO","u":"1 LIT","s":7,"lvl":"Bajo"},{"c":"FOL-010","n":"GURAFOL K-50 SL","cat":"FOLIARE","u":"LITRO","s":0,"lvl":"Agotado"},{"c":"FOL-009","n":"GURAFOL PLUS","cat":"FOLIARE","u":"LITRO","s":0,"lvl":"Agotado"},{"c":"FOL-024","n":"HUMI Z 1","cat":"FOLIARE","u":"1 LITRO","s":0,"lvl":"Agotado"},{"c":"INS-022","n":"IMIDACLOPRIL 70 WG (KAINDOR)","cat":"INSECTICIDA","u":"50 GRAMO","s":133,"lvl":"OK"},{"c":"HER-060","n":"INICIO IMAZAPYR PLUS 35 SL","cat":"HERBICIDA","u":"1 LITRO","s":0,"lvl":"Agotado"},{"c":"HER-057","n":"IRIA","cat":"HERBICIDA","u":"1 LITRO","s":0,"lvl":"Agotado"},{"c":"FUN-007","n":"ISOPROMAP","cat":"FUNGICIDA","u":"LITRO","s":8,"lvl":"Bajo"},{"c":"INS-002","n":"JAGER 44 EC","cat":"INSECTICIDA","u":"LITRO","s":1,"lvl":"Bajo"},{"c":"INS-006","n":"KAMAL","cat":"INSECTICIDA","u":"LITRO","s":0,"lvl":"Agotado"},{"c":"HER-048","n":"KANDAR NEXT 6 OD","cat":"HERBICIDA","u":"1 LITRO","s":0,"lvl":"Agotado"},{"c":"FUN-006","n":"KASUGAN","cat":"FUNGICIDA","u":"LITRO","s":0,"lvl":"Agotado"},{"c":"HER-012","n":"KEMABZANZ","cat":"HERBICIDA","u":"LITRO","s":0,"lvl":"Agotado"},{"c":"INS-026","n":"KILATE 10 EC","cat":"INSECTICIDA","u":"LITRO","s":0,"lvl":"Agotado"},{"c":"FOL-028","n":"KINEPLANT POTASIO","cat":"FOLIARE","u":"1 LITRO","s":9,"lvl":"Bajo"},{"c":"HER-023","n":"LEYENDA 39 EC","cat":"HERBICIDA","u":"GALON 5 LIT","s":0,"lvl":"Agotado"},{"c":"HER-019","n":"LIXOFURON 60 WG (ALAY)","cat":"HERBICIDA","u":"SOBRE","s":0,"lvl":"Agotado"},{"c":"FOL-027","n":"LOUR ACIDOS HUMICOS","cat":"FOLIARE","u":"1 LITRO","s":5,"lvl":"Bajo"},{"c":"INS-028","n":"MAGNETO","cat":"INSECTICIDA","u":"1 LITRO","s":1,"lvl":"Bajo"},{"c":"INS-033","n":"MAGNETO PTA","cat":"INSECTICIDA","u":"250 CC","s":0,"lvl":"Agotado"},{"c":"FUN-012","n":"MANCUERNA 28 SC","cat":"FUNGICIDA","u":"1 LITRO","s":4,"lvl":"Bajo"},{"c":"INS-015","n":"MANTIS","cat":"INSECTICIDA","u":"SOBRE","s":0,"lvl":"Agotado"},{"c":"FOL-035","n":"MAX ORGANIC","cat":"FOLIARE","u":"1 LIT","s":29,"lvl":"OK"},{"c":"HER-055","n":"MAZET UP 48 EC","cat":"HERBICIDA","u":"1 LIT","s":0,"lvl":"Agotado"},{"c":"HER-068","n":"MERCENARIO 18 SL (GLUFOSINATO)","cat":"HERBICIDA","u":"20 LITROS","s":0,"lvl":"Agotado"},{"c":"FOL-017","n":"NANO HUMIC","cat":"FOLIARE","u":"200 GRAMOS","s":1,"lvl":"Bajo"},{"c":"FOL-016","n":"NANOFERT INICIO","cat":"FOLIARE","u":"200 GRAMOS","s":7,"lvl":"OK"},{"c":"FUN-013","n":"NEPER","cat":"FUNGICIDA","u":"1 LITRO","s":0,"lvl":"Agotado"},{"c":"FUN-010","n":"NESTA KAÑON","cat":"FUNGICIDA","u":"SOBRE","s":0,"lvl":"Agotado"},{"c":"INS-019","n":"NESTA LLUVIA 75 WG","cat":"INSECTICIDA","u":"100 GRAMOS","s":0,"lvl":"Agotado"},{"c":"INS-025","n":"NOCAUT 5.7 WG (EMAMETIN)","cat":"INSECTICIDA","u":"100 GRS","s":58,"lvl":"OK"},{"c":"HER-015","n":"NOVATO 20 SL","cat":"HERBICIDA","u":"LITRO","s":0,"lvl":"Agotado"},{"c":"FOL-001","n":"NUTRIFERQUIDO","cat":"FOLIARE","u":"LIBRA 1","s":95,"lvl":"OK"},{"c":"HER-065","n":"PARAMATE (PARAQUAT)","cat":"HERBICIDA","u":"1 LITRO","s":22,"lvl":"OK"},{"c":"HER-046","n":"PIKUAT 20 SL (PARAQUAT)","cat":"HERBICIDA","u":"5 LITROS","s":1,"lvl":"Bajo"},{"c":"FUN-015","n":"PROPIFOR 70 WP","cat":"FUNGICIDA","u":"750 GRAMO","s":1,"lvl":"Bajo"},{"c":"FUN-001","n":"PROPINA","cat":"FUNGICIDA","u":"SOBRE","s":0,"lvl":"Agotado"},{"c":"FUN-004","n":"PROZICAR","cat":"FUNGICIDA","u":"LITRO","s":0,"lvl":"Agotado"},{"c":"INS-027","n":"PUNTERO 24 SL (LAMBDACYALOTRINA)","cat":"INSECTICIDA","u":"1 LITRO","s":67,"lvl":"OK"},{"c":"INS-032","n":"PUÑO 40 EC","cat":"INSECTICIDA","u":"1 LITRO","s":13,"lvl":"OK"},{"c":"HER-044","n":"QUILUBRISA (2-4-D) 72 SL","cat":"HERBICIDA","u":"3.5 LITRO","s":0,"lvl":"Agotado"},{"c":"HER-021","n":"QUIMURON 80 WG","cat":"HERBICIDA","u":"SOBRE","s":0,"lvl":"Agotado"},{"c":"FUN-011","n":"R. MANCOZEB+CIMOXANIL 72 WP","cat":"FUNGICIDA","u":"1 KILO","s":0,"lvl":"Agotado"},{"c":"FOL-018","n":"RAI-Z","cat":"FOLIARE","u":"1 LITRO","s":0,"lvl":"Agotado"},{"c":"FOL-029","n":"RAICEL","cat":"FOLIARE","u":"1 LITRO","s":1,"lvl":"Bajo"},{"c":"FUN-003","n":"RAINBOW CARBENDAZIN","cat":"FUNGICIDA","u":"LITRO","s":5,"lvl":"Bajo"},{"c":"HER-045","n":"RAINBOW GLIFOSATO","cat":"HERBICIDA","u":"GARRAFON DE 20 LIT","s":0,"lvl":"Agotado"},{"c":"INS-003","n":"RAINBOW OXAMIL","cat":"INSECTICIDA","u":"LITRO","s":0,"lvl":"Agotado"},{"c":"HER-024","n":"RAINBOW PROPANIL","cat":"HERBICIDA","u":"GALON 3.5 LITRO","s":0,"lvl":"Agotado"},{"c":"HER-039","n":"RAINFOSATO / REVOLVER","cat":"HERBICIDA","u":"20 LITROS","s":0,"lvl":"Agotado"},{"c":"FOL-006","n":"RAIPLUS","cat":"FOLIARE","u":"LITRO","s":0,"lvl":"Agotado"},{"c":"HER-054","n":"RESON 50EC","cat":"HERBICIDA","u":"1 LIT","s":0,"lvl":"Agotado"},{"c":"HER-017","n":"RUBI 26 SL","cat":"HERBICIDA","u":"LITRO","s":0,"lvl":"Agotado"},{"c":"HER-037","n":"SALUTE CLOMAZONE","cat":"HERBICIDA","u":"1 LITRO","s":8,"lvl":"OK"},{"c":"ABO-002","n":"SELECT SUPER","cat":"FERTILIZANTE","u":"LITRO","s":0,"lvl":"Agotado"},{"c":"OTR-012","n":"SEMILLA ARROZ JUMA 69-20","cat":"OTRO","u":"1 QQ","s":0,"lvl":"Agotado"},{"c":"OTR-007","n":"SEMILLA ARROZ LUCERO","cat":"OTRO","u":"1 QUINTAL","s":2,"lvl":"Bajo"},{"c":"OTR-013","n":"SEMILLA ARROZ ROBUSTA CERT.","cat":"OTRO","u":"1 QQ","s":0,"lvl":"Agotado"},{"c":"OTR-009","n":"SEMILLA DE ARROZ LUCERO CERTIFICADA","cat":"OTRO","u":"1 QUINTAL","s":0,"lvl":"Agotado"},{"c":"FUN-014","n":"SHARDA KASUGAMYCINA","cat":"FUNGICIDA","u":"1 LITRO","s":0,"lvl":"Agotado"},{"c":"HER-009","n":"SHOFAR 72 SL 2-4-D","cat":"HERBICIDA","u":"LITRO","s":0,"lvl":"Agotado"},{"c":"FOL-033","n":"SILISEC","cat":"FOLIARE","u":"1 LIT.","s":12,"lvl":"OK"},{"c":"INS-010","n":"SIMCROM","cat":"INSECTICIDA","u":"LITRO","s":2,"lvl":"Bajo"},{"c":"FOL-002","n":"SM3 AMINO SL","cat":"FOLIARE","u":"LITRO","s":0,"lvl":"Agotado"},{"c":"ABO-011","n":"STINGER PLUS 0.83 GR","cat":"FERTILIZANTE","u":"50 LIB","s":0,"lvl":"Agotado"},{"c":"ABO-003","n":"STINGERPLUS","cat":"FERTILIZANTE","u":"0.83 GR","s":0,"lvl":"Agotado"},{"c":"ABO-008","n":"SULFATO DE AMONIO","cat":"FERTILIZANTE","u":"QQ","s":1,"lvl":"Bajo"},{"c":"OTR-003","n":"SURFACID","cat":"OTRO","u":"LITRO","s":4,"lvl":"Bajo"},{"c":"FOL-021","n":"TABLETA GIBERELINA 10%","cat":"FOLIARE","u":"TABLETA","s":76,"lvl":"OK"},{"c":"FUN-018","n":"TANDEM","cat":"FUNGICIDA","u":"500 CC","s":0,"lvl":"Agotado"},{"c":"HER-018","n":"TEL CROP CLOMAZONE","cat":"HERBICIDA","u":"LITRO","s":0,"lvl":"Agotado"},{"c":"HER-053","n":"TENOR 48EC GL PROPA","cat":"HERBICIDA","u":"3.5 LIT","s":0,"lvl":"Agotado"},{"c":"INS-023","n":"THIAMETOHAN (EMEDER)","cat":"INSECTICIDA","u":"100 GRAMO","s":0,"lvl":"Agotado"},{"c":"HER-014","n":"TIDE 2-4-D AMINA","cat":"HERBICIDA","u":"LITRO","s":0,"lvl":"Agotado"},{"c":"FUN-016","n":"TINKASU 2SL (KASUGAMICINA)","cat":"FUNGICIDA","u":"1 LIT","s":12,"lvl":"Bajo"},{"c":"HER-049","n":"TIRA (GLUFOSINATO)","cat":"HERBICIDA","u":"20 LITROS","s":0,"lvl":"Agotado"},{"c":"HER-005","n":"TIZON 35.5 SL","cat":"HERBICIDA","u":"LITRO","s":10,"lvl":"OK"},{"c":"HER-020","n":"TOP RICE","cat":"HERBICIDA","u":"SOBRE","s":0,"lvl":"Agotado"},{"c":"INS-028","n":"TREGUA","cat":"INSECTICIDA","u":"1 LITRO","s":16,"lvl":"OK"},{"c":"INS-005","n":"TRIZA","cat":"INSECTICIDA","u":"LITRO","s":0,"lvl":"Agotado"},{"c":"ABO-001","n":"UREA (46-0-0) ABONO UREA","cat":"FERTILIZANTE","u":"1 QQ","s":0,"lvl":"Agotado"},{"c":"ABO-010","n":"UREAM","cat":"FERTILIZANTE","u":"1 QQ","s":0,"lvl":"Agotado"},{"c":"HER-013","n":"VANDANRICE PLUS 20 OD","cat":"HERBICIDA","u":"LITRO","s":1,"lvl":"Bajo"},{"c":"FOL-025","n":"VITAFOL ZINC","cat":"FOLIARE","u":"1 LITRO","s":65,"lvl":"OK"},{"c":"HER-042","n":"WITAP 40WG (CARFENTRAZONE)","cat":"HERBICIDA","u":"100 GRAMO","s":0,"lvl":"Agotado"},{"c":"HER-010","n":"X RICE","cat":"HERBICIDA","u":"GRAMO 100","s":15,"lvl":"Bajo"},{"c":"INS-031","n":"XPIRE 25EC","cat":"INSECTICIDA","u":"1 LIT","s":6,"lvl":"OK"},{"c":"FUN-08","n":"YUVENTO","cat":"FUNGICIDA","u":"LITRO","s":0,"lvl":"Agotado"},{"c":"OTR-011","n":"Z PH","cat":"OTRO","u":"250 CC","s":0,"lvl":"Agotado"},{"c":"OTR-010","n":"Z PH COMPLEX","cat":"OTRO","u":"1 LITRO","s":2,"lvl":"Bajo"},{"c":"INS-011","n":"ZACK ZAPE","cat":"INSECTICIDA","u":"LITRO","s":3,"lvl":"Bajo"},{"c":"FOL-023","n":"ZEATYN MIX","cat":"FOLIARE","u":"1 LITRO","s":0,"lvl":"Agotado"},{"c":"FOL-022","n":"ZEATYN MIX (PTA)","cat":"FOLIARE","u":"250 CC","s":0,"lvl":"Agotado"}];
-      var CATS = [
-        {k:"ALL", label:"Todos"},
-        {k:"HERBICIDA", label:"Herbicidas"},
-        {k:"FOLIARE", label:"Foliares"},
-        {k:"INSECTICIDA", label:"Insecticidas"},
-        {k:"FUNGICIDA", label:"Fungicidas"},
-        {k:"FERTILIZANTE", label:"Fertilizantes"},
-        {k:"OTRO", label:"Otros"}
-      ];
-      var CAT_LABEL = {HERBICIDA:"Herbicida",FOLIARE:"Foliar",INSECTICIDA:"Insecticida",FUNGICIDA:"Fungicida",FERTILIZANTE:"Fertilizante",OTRO:"Otro"};
-      var ICONS = {
-        HERBICIDA:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 21v-8"/><path d="M12 13c0-3.5-2.8-5.5-7-5.5 0 4 2.3 6.5 7 5.5z"/><path d="M12 10c.3-3.3 2.6-5.2 6.5-5.2-.2 3.8-2.2 6-6.5 5.2z"/></svg>',
-        FOLIARE:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 20c8 1 14-5 14-15-9 0-15 5-14 15z"/><path d="M5 20C8 14 12 10 17 7"/></svg>',
-        INSECTICIDA:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><ellipse cx="12" cy="13" rx="4.5" ry="6"/><path d="M12 7V4M8 5l2 2M16 5l-2 2M7.5 11H3M7.5 16H3M16.5 11H21M16.5 16H21"/></svg>',
-        FUNGICIDA:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg>',
-        FERTILIZANTE:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M6 8l1.5-4h9L18 8v11a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2z"/><path d="M6 12h12M10 16h4"/></svg>',
-        OTRO:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 8l8-4 8 4v8l-8 4-8-4z"/><path d="M4 8l8 4 8-4M12 12v8"/></svg>'
-      };
-      var state = {q:"", cat:"ALL", onlyAvail:false, shown:48};
-      var quote = []; // códigos en la cotización (solo en memoria, esta sesión)
-      var current = null;
-
-      var $ = function(id){return document.getElementById(id);};
-      function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
-      function availInfo(p){
-        if(p.lvl==="OK") return {cls:"dot-ok", txt:"Producto disponible"};
-        if(p.lvl==="Bajo") return {cls:"dot-bajo", txt:"Poco stock"};
-        return {cls:"dot-out", txt:"Agotado"};
-      }
-      function inQuote(code){return quote.indexOf(code+"|")>-1 || quote.some(function(q){return q.code===code;});}
-      function thumb(p, big){
-        return '<div class="thumb-art cat-'+p.cat+'">'+(ICONS[p.cat]||ICONS.OTRO)+'<span class="pres">'+esc(p.u)+'</span><span class="catname">'+esc((CAT_LABEL[p.cat]||p.cat).toUpperCase())+' · AGROVERDE AGV</span></div>';
-      }
-      function card(p){
-        var a = availInfo(p);
-        var added = quote.some(function(q){return q.code===p.c && q.name===p.n;});
-        return '<article class="pcard'+(p.lvl==="Agotado"?" is-out":"")+'">'
-          + '<button class="thumb" type="button" data-detail="'+esc(p.c)+'|'+esc(p.n)+'" aria-label="Ver detalle de '+esc(p.n)+'">'+thumb(p)+'</button>'
-          + '<div class="pcard-body"><h4>'+esc(p.n)+'</h4><span class="code">'+esc(p.c)+'</span>'
-          + '<span class="avail"><span class="dot '+a.cls+'"></span>'+a.txt+'</span>'
-          + '<div class="actions-row"><button class="btn-quote'+(added?" added":"")+'" type="button" data-add="'+esc(p.c)+'|'+esc(p.n)+'">'+(added?"✓ En cotización":"Cotizar")+'</button>'
-          + '<button class="btn-detail" type="button" data-detail="'+esc(p.c)+'|'+esc(p.n)+'">Ver</button></div></div></article>';
-      }
-      function findProduct(key){
-        var parts = key.split("|"); var code = parts[0], name = parts.slice(1).join("|");
-        for(var i=0;i<PRODUCTS.length;i++){ if(PRODUCTS[i].c===code && PRODUCTS[i].n===name) return PRODUCTS[i]; }
-        for(var j=0;j<PRODUCTS.length;j++){ if(PRODUCTS[j].c===code) return PRODUCTS[j]; }
-        return null;
-      }
-      function filtered(){
-        var q = state.q.trim().toLowerCase();
-        return PRODUCTS.filter(function(p){
-          if(state.cat!=="ALL" && p.cat!==state.cat) return false;
-          if(state.onlyAvail && p.lvl==="Agotado") return false;
-          if(q && (p.n.toLowerCase().indexOf(q)===-1 && p.c.toLowerCase().indexOf(q)===-1 && p.cat.toLowerCase().indexOf(q)===-1)) return false;
-          return true;
-        });
-      }
-      function render(){
-        // Destacados: con stock OK, rotando variedad de categorías
-        var feat = PRODUCTS.filter(function(p){return p.lvl==="OK";}).slice(0,8);
-        $("featured-grid").innerHTML = feat.map(card).join("");
-        var list = filtered();
-        $("result-count").textContent = list.length + (list.length===1?" producto":" productos") + (state.cat!=="ALL" ? " en "+(CAT_LABEL[state.cat]||state.cat) : "") + (state.q ? " para “"+state.q+"”" : "");
-        $("product-grid").innerHTML = list.slice(0, state.shown).map(card).join("");
-        $("empty-box").hidden = list.length>0;
-        $("show-more").hidden = list.length<=state.shown;
-        $("quote-count").textContent = quote.length;
-        renderQuote();
-      }
-      function renderQuote(){
-        var box = $("quote-items");
-        if(!quote.length){ box.innerHTML = '<p class="quote-empty">Todavía no agregas productos.<br>Toca “Cotizar” en cualquier producto.</p>'; }
-        else{
-          box.innerHTML = quote.map(function(q,i){
-            return '<div class="quote-item"><div><b>'+esc(q.name)+'</b><span>'+esc(q.code)+' · '+esc(q.unit)+'</span></div><button type="button" data-remove="'+i+'">Quitar</button></div>';
-          }).join("");
-        }
-        var lines = quote.map(function(q){return "• "+q.name+" ("+q.code+", "+q.unit+")";});
-        var msg = "Hola AGROVERDE AGV, quiero cotizar estos productos:\n" + lines.join("\n");
-        $("quote-send").href = "https://wa.me/18094899215?text=" + encodeURIComponent(msg);
-      }
-      function addToQuote(p){
-        if(!quote.some(function(q){return q.code===p.c && q.name===p.n;})){
-          quote.push({code:p.c, name:p.n, unit:p.u});
-        }
-        render();
-      }
-      function openDetail(p){
-        current = p;
-        var a = availInfo(p);
-        $("modal-art").innerHTML = thumb(p, true);
-        $("modal-name").textContent = p.n;
-        $("modal-code").textContent = p.c;
-        $("modal-tags").innerHTML = '<span class="tag">'+esc(CAT_LABEL[p.cat]||p.cat)+'</span><span class="tag">Presentación: '+esc(p.u)+'</span>';
-        $("modal-avail").innerHTML = '<span class="dot '+a.cls+'"></span>' + (p.lvl==="OK" ? "Producto disponible" : p.lvl==="Bajo" ? "Poco stock — últimas unidades" : "Agotado por el momento");
-        $("modal-note").textContent = p.lvl==="Agotado"
-          ? "Este producto está agotado en Villa Riva. Agrégalo a tu cotización y te avisamos precio y fecha de reposición por WhatsApp."
-          : "Precio a cotizar: no publicamos precios en línea. Agrégalo a tu cotización o pídelo directo por WhatsApp y te respondemos con el precio del día. Horario: lun–vie 7 AM–6 PM, sáb 7 AM–3 PM.";
-        $("modal-add").textContent = quote.some(function(q){return q.code===p.c && q.name===p.n;}) ? "✓ Ya está en tu cotización" : "Cotizar";
-        $("modal-wa").href = "https://wa.me/18094899215?text=" + encodeURIComponent("Hola AGROVERDE AGV, quiero cotizar: "+p.n+" ("+p.c+", "+p.u+").");
-        $("modal-back").classList.add("open");
-        document.body.style.overflow = "hidden";
-      }
-      function closeDetail(){ $("modal-back").classList.remove("open"); document.body.style.overflow=""; }
-
-      // Chips de categorías
-      var chipsHtml = CATS.map(function(c){
-        var n = c.k==="ALL" ? PRODUCTS.length : PRODUCTS.filter(function(p){return p.cat===c.k;}).length;
-        return '<button class="chip" type="button" data-cat="'+c.k+'" aria-pressed="'+(c.k==="ALL")+'">'+c.label+' <small>'+n+'</small></button>';
-      }).join("");
-      $("cat-chips").innerHTML = chipsHtml;
-      $("cat-chips").addEventListener("click", function(e){
-        var b = e.target.closest("[data-cat]"); if(!b) return;
-        state.cat = b.getAttribute("data-cat"); state.shown = 48;
-        Array.prototype.forEach.call($("cat-chips").children, function(ch){ ch.setAttribute("aria-pressed", ch===b ? "true":"false"); });
-        render();
-        document.getElementById("tienda").scrollIntoView({behavior:"smooth", block:"start"});
-      });
-
-      $("search-form").addEventListener("submit", function(e){ e.preventDefault(); state.q = $("q").value; state.shown=48; render(); document.getElementById("tienda").scrollIntoView({behavior:"smooth"}); });
-      $("q").addEventListener("input", function(){ state.q = this.value; state.shown=48; render(); });
-      $("only-avail").addEventListener("change", function(){ state.onlyAvail = this.checked; state.shown=48; render(); });
-      $("show-more").addEventListener("click", function(){ state.shown += 48; render(); });
-
-      document.addEventListener("click", function(e){
-        var d = e.target.closest("[data-detail]");
-        if(d){ var p = findProduct(d.getAttribute("data-detail")); if(p) openDetail(p); return; }
-        var a = e.target.closest("[data-add]");
-        if(a){ var p2 = findProduct(a.getAttribute("data-add")); if(p2){ addToQuote(p2); $("quote-panel").classList.add("open"); } return; }
-        var r = e.target.closest("[data-remove]");
-        if(r){ quote.splice(parseInt(r.getAttribute("data-remove"),10),1); render(); }
-      });
-      $("modal-close").addEventListener("click", closeDetail);
-      $("modal-back").addEventListener("click", function(e){ if(e.target===this) closeDetail(); });
-      document.addEventListener("keydown", function(e){ if(e.key==="Escape"){ closeDetail(); $("quote-panel").classList.remove("open"); } });
-      $("modal-add").addEventListener("click", function(){ if(current){ addToQuote(current); this.textContent="✓ Ya está en tu cotización"; } });
-      $("open-quote").addEventListener("click", function(){ $("quote-panel").classList.add("open"); });
-      $("close-quote").addEventListener("click", function(){ $("quote-panel").classList.remove("open"); });
-
-      // Saludo según la hora
-      var h = new Date().getHours();
-      $("greet-word").textContent = h < 12 ? "Buenos días" : h < 19 ? "Buenas tardes" : "Buenas noches";
-
-      render();
-    })();
-  </script>
 </body>
 </html>
