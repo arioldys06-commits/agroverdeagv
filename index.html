@@ -243,6 +243,15 @@
     .leader-role{font-weight:800;color:var(--green);margin:0 0 18px}
     .leader-copy p:last-child{color:var(--muted);font-size:1.08rem;max-width:560px;margin:0}
     @media(max-width:850px){.leader-row{grid-template-columns:1fr}.leader-photo img{aspect-ratio:1/1}.leader-copy{padding:36px 26px}}
+
+    /* ===== Tasa de referencia del dólar (Banco Central RD) ===== */
+    .tasa-dolar{background:var(--lime);color:#12291d;border-bottom:1px solid rgba(18,41,29,.25)}
+    .tasa-dolar-inner{display:flex;align-items:center;flex-wrap:wrap;gap:10px 30px;padding:13px max(24px,calc((100vw - 1220px)/2))}
+    .tasa-dolar-label{font-weight:800;letter-spacing:.1em;text-transform:uppercase;font-size:.8rem}
+    .tasa-dolar-valores{display:flex;flex-wrap:wrap;gap:8px 26px;font-weight:600}
+    .tasa-dolar-valores strong{font-weight:900;font-variant-numeric:tabular-nums}
+    .tasa-dolar-meta{margin-left:auto;font-size:.88rem;font-weight:600;color:#2c4636}
+    @media(max-width:760px){.tasa-dolar-inner{gap:6px 18px;padding-top:11px;padding-bottom:11px}.tasa-dolar-meta{margin-left:0;width:100%}}
   </style>
 <link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="apple-touch-icon" href="/favicon.svg"></head>
 <body>
@@ -253,6 +262,17 @@
       <a class="nav-hide" href="#nosotros">Empresa</a><a href="#productores">Productores</a><a href="#inversionistas">Inversionistas</a><a class="nav-hide" href="#patrocinadores">Aliados</a><a class="nav-hide" href="#noticias">Noticias</a><a class="nav-hide" href="#ubicacion">Zonas</a><a class="pill" href="#contacto">Contacto</a>
     </div>
   </nav>
+
+  <div class="tasa-dolar" aria-label="Tasa de cambio de referencia del dólar">
+    <div class="tasa-dolar-inner">
+      <span class="tasa-dolar-label">Tasa del dólar</span>
+      <span class="tasa-dolar-valores">
+        <span>Compra <strong id="tasa-compra">RD$60.78</strong></span>
+        <span>Venta <strong id="tasa-venta">RD$61.13</strong></span>
+      </span>
+      <span class="tasa-dolar-meta"><time id="tasa-fecha" datetime="2026-12-24">24 de diciembre de 2026</time> · Fuente: Banco Central de la República Dominicana</span>
+    </div>
+  </div>
 
   <main id="inicio">
     <header class="corp-hero">
@@ -547,6 +567,40 @@
         var handle=MapHelpers.mountPlaceListMap(mapEl,{places:zones,rows:rows,baseStyle:'light'},showStaticMap);
         if(handle&&mapNotices){mapNotices.style.display='none';}
       }
+    })();
+  </script>
+  <script>
+    (function(){
+      var compraEl=document.getElementById('tasa-compra');
+      var ventaEl=document.getElementById('tasa-venta');
+      var fechaEl=document.getElementById('tasa-fecha');
+      if(!compraEl||!ventaEl||!fechaEl||!window.fetch){return;}
+      function formatoTasa(valor){
+        var numero=Number(valor);
+        return isFinite(numero)?'RD$'+numero.toFixed(2):null;
+      }
+      function formatoFecha(fecha){
+        var partes=String(fecha).split('-');
+        if(partes.length!==3){return null;}
+        var anio=Number(partes[0]),mes=Number(partes[1]),dia=Number(partes[2]);
+        if(!anio||mes<1||mes>12||dia<1||dia>31){return null;}
+        var meses=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+        return dia+' de '+meses[mes-1]+' de '+anio;
+      }
+      fetch('/api/tasa-dolar')
+        .then(function(respuesta){
+          if(!respuesta.ok){throw new Error('Respuesta no válida');}
+          return respuesta.json();
+        })
+        .then(function(datos){
+          var compra=formatoTasa(datos.compra);
+          var venta=formatoTasa(datos.venta);
+          var fecha=formatoFecha(datos.fecha);
+          if(compra){compraEl.textContent=compra;}
+          if(venta){ventaEl.textContent=venta;}
+          if(fecha){fechaEl.textContent=fecha;fechaEl.setAttribute('datetime',datos.fecha);}
+        })
+        .catch(function(){/* Se conservan los valores de respaldo mostrados. */});
     })();
   </script>
 
